@@ -1,7 +1,0 @@
-cd rental-dashboard
-git init
-git add .
-git commit -m "Rental dashboard con sincronización en vivo"
-git branch -M main
-git remote add origin https://github.com/TU-USUARIO/rental-dashboard.git
-git push -u origin main
